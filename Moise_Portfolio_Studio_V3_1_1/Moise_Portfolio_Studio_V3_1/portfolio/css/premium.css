@@ -1,12 +1,12 @@
 /* Moise — premium layer. Loads last; additive, removable. Palette shared with MONETA. */
 :root {
-    --navy-0: #071A33;
-    --lav: #8795ff;
-    --lav-2: #a9b3ff;
-    --mint: #62c4a3;
+    --navy-0: #303236;
+    --lav: #b79ab4;
+    --lav-2: #c2d0da;
+    --mint: #b79ab4;
     --ease: cubic-bezier(.22, .61, .36, 1);
     --radius: 20px;
-    --glow: 0 24px 60px -24px rgba(135, 149, 255, .45);
+    --glow: 0 24px 60px -24px rgba(183, 154, 180, .45);
 }
 
 html {
@@ -19,7 +19,7 @@ body {
     line-height: 1.65;
     -webkit-font-smoothing: antialiased;
     text-rendering: optimizeLegibility;
-    background: radial-gradient(900px 600px at 85% -5%, rgba(135, 149, 255, .16), transparent 60%), radial-gradient(700px 500px at -10% 30%, rgba(98, 196, 163, .08), transparent 60%), var(--background);
+    background: radial-gradient(900px 600px at 85% -5%, rgba(183, 154, 180, .16), transparent 60%), radial-gradient(700px 500px at -10% 30%, rgba(183, 154, 180, .08), transparent 60%), var(--background);
     background-attachment: fixed;
     animation: pageIn .6s var(--ease) backwards
 }
@@ -38,7 +38,7 @@ body {
 
 ::selection {
     background: var(--lav);
-    color: #071A33
+    color: #303236
 }
 
 h1,
@@ -87,14 +87,14 @@ p {
 .site-header {
     backdrop-filter: blur(16px) saturate(140%);
     -webkit-backdrop-filter: blur(16px) saturate(140%);
-    background: rgba(11, 37, 69, .62) !important;
+    background: rgba(48, 50, 54, .62) !important;
     border-bottom: 1px solid transparent;
     transition: border-color .3s, background .3s
 }
 
 .site-header.scrolled {
     border-bottom-color: var(--border);
-    background: rgba(7, 26, 51, .84) !important
+    background: rgba(48, 50, 54, .84) !important
 }
 
 .desktop-nav a {
@@ -137,9 +137,9 @@ p {
 
 .button-primary,
 .pm-btn.primary {
-    background: linear-gradient(135deg, #fff, #e6e9ff) !important;
-    color: #0B2545 !important;
-    box-shadow: 0 10px 30px -12px rgba(135, 149, 255, .7)
+    background: linear-gradient(135deg, #fff, #e5ebee) !important;
+    color: #303236 !important;
+    box-shadow: 0 10px 30px -12px rgba(183, 154, 180, .7)
 }
 
 .button:hover,
@@ -263,7 +263,7 @@ button:focus-visible {
 .project-card {
     border-radius: var(--radius);
     padding: clamp(1rem, 2.4vw, 1.8rem);
-    background: linear-gradient(160deg, rgba(26, 66, 102, .55), rgba(18, 51, 84, .35));
+    background: linear-gradient(160deg, rgba(104, 107, 112, .55), rgba(69, 72, 77, .35));
     border: 1px solid var(--border);
     box-shadow: 0 30px 60px -40px rgba(0, 0, 0, .7);
     transition: transform .45s var(--ease), border-color .3s, box-shadow .45s;
@@ -279,12 +279,12 @@ button:focus-visible {
     z-index: -1;
     opacity: 0;
     transition: opacity .4s;
-    background: radial-gradient(500px circle at var(--mx, 50%) var(--my, 0%), rgba(135, 149, 255, .18), transparent 45%)
+    background: radial-gradient(500px circle at var(--mx, 50%) var(--my, 0%), rgba(183, 154, 180, .18), transparent 45%)
 }
 
 .project-card:hover {
     transform: translateY(-6px);
-    border-color: rgba(135, 149, 255, .5);
+    border-color: rgba(183, 154, 180, .5);
     box-shadow: var(--glow)
 }
 
@@ -313,7 +313,7 @@ button:focus-visible {
     font-weight: 800;
     letter-spacing: .2em;
     color: var(--lav-2);
-    background: radial-gradient(circle at 30% 20%, rgba(135, 149, 255, .35), transparent 55%), radial-gradient(circle at 80% 90%, rgba(98, 196, 163, .25), transparent 50%), #0d2b4d
+    background: radial-gradient(circle at 30% 20%, rgba(183, 154, 180, .35), transparent 55%), radial-gradient(circle at 80% 90%, rgba(183, 154, 180, .25), transparent 50%), #35373a
 }
 
 .tags span {
@@ -332,9 +332,9 @@ button:focus-visible {
     font-size: .72rem;
     font-weight: 700;
     letter-spacing: .12em;
-    border: 1px solid rgba(98, 196, 163, .5);
+    border: 1px solid rgba(183, 154, 180, .5);
     color: var(--mint);
-    background: rgba(98, 196, 163, .08)
+    background: rgba(183, 154, 180, .08)
 }
 
 .badge::before {
@@ -343,7 +343,7 @@ button:focus-visible {
     height: 7px;
     border-radius: 50%;
     background: var(--mint);
-    box-shadow: 0 0 0 0 rgba(98, 196, 163, .7);
+    box-shadow: 0 0 0 0 rgba(183, 154, 180, .7);
     animation: pulse 2s infinite
 }
 
@@ -416,7 +416,7 @@ button:focus-visible {
     overflow: hidden;
     border: 1px solid var(--border);
     box-shadow: var(--glow);
-    background: #0b1a30
+    background: #16181b
 }
 
 .pm-shot img {
@@ -436,13 +436,13 @@ button:focus-visible {
     padding: 1.5rem;
     border-radius: 18px;
     border: 1px solid var(--border);
-    background: linear-gradient(160deg, rgba(26, 66, 102, .5), rgba(18, 51, 84, .25));
+    background: linear-gradient(160deg, rgba(104, 107, 112, .5), rgba(69, 72, 77, .25));
     transition: transform .35s var(--ease), border-color .3s
 }
 
 .pm-card:hover {
     transform: translateY(-4px);
-    border-color: rgba(135, 149, 255, .5)
+    border-color: rgba(183, 154, 180, .5)
 }
 
 .pm-card h3 {
@@ -640,7 +640,7 @@ h3 {
 
 .pager-dots a[aria-current=page] {
     background: linear-gradient(135deg, var(--lav), var(--mint));
-    color: #071A33;
+    color: #303236;
     border-color: transparent
 }
 
@@ -657,7 +657,7 @@ h3 {
     padding: 1.3rem 1.5rem;
     border-radius: 18px;
     border: 1px solid var(--border);
-    background: linear-gradient(160deg, rgba(26, 66, 102, .5), rgba(18, 51, 84, .25));
+    background: linear-gradient(160deg, rgba(104, 107, 112, .5), rgba(69, 72, 77, .25));
     text-decoration: none;
     color: #fff;
     transition: transform .35s var(--ease), border-color .3s, box-shadow .35s
@@ -665,7 +665,7 @@ h3 {
 
 .pager-card:hover {
     transform: translateY(-4px);
-    border-color: rgba(135, 149, 255, .55);
+    border-color: rgba(183, 154, 180, .55);
     box-shadow: var(--glow)
 }
 
@@ -738,9 +738,13 @@ h3 {
 
 .site-header,
 .site-header.scrolled {
-    background: rgba(7, 26, 51, .92) !important
+    background: rgba(48, 50, 54, .92) !important
 }
 /* Accessibility and viewport repairs; project layout and content remain original. */
 @media(prefers-reduced-motion:reduce){.reveal,.reveal.visible{opacity:1!important;transform:none!important}}
 .mobile-menu{height:100vh;height:100dvh;box-sizing:border-box;overflow-y:auto;overscroll-behavior:contain}
 @media(max-height:500px){.mobile-menu nav{margin-top:1rem;gap:.5rem}.mobile-menu nav a{font-size:1.5rem}}
+
+/* Project navigation: descriptive destinations, including sequence boundaries. */
+.pager-description {font-size:.85rem;line-height:1.45;color:#d1d3d6;letter-spacing:normal;font-weight:400;}
+.pager-card:focus-visible {outline:2px solid #b79ab4;outline-offset:4px;}

@@ -16,7 +16,7 @@
       document.querySelectorAll('[data-home-link]').forEach(link => link.href = 'projects/project-' + project.id + '.html');
       document.querySelector('[data-home-title]').textContent = project.title;
       document.querySelector('[data-home-category]').textContent = project.tags.slice(0, 2).join(' / ');
-      document.querySelector('[data-home-count]').textContent = String(current + 1).padStart(2, '0') + ' / 05';
+      document.querySelector('[data-home-count]').textContent = String(current + 1).padStart(2, '0') + ' / ' + String(projects.length).padStart(2, '0');
       document.querySelectorAll('[data-home-slide]').forEach(button => button.setAttribute('aria-pressed', String(Number(button.dataset.homeSlide) === current)));
     }
     document.querySelectorAll('[data-home-slide]').forEach(button => button.addEventListener('click', () => show(Number(button.dataset.homeSlide))));
